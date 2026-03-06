@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>股票資料爬蟲網頁</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <main class="container">
+    <h1>股票資料查詢</h1>
+    <p>輸入股票代號（例如：AAPL、TSM、2330.TW）</p>
+
+    <form id="stock-form">
+      <input id="symbol" type="text" placeholder="請輸入代號" required />
+      <button type="submit">查詢</button>
+    </form>
+
+    <section id="result" class="result hidden"></section>
+    <p id="error" class="error hidden"></p>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
